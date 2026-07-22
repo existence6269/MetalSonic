@@ -1,3 +1,5 @@
+from action import Attack, Critical, Heal
+
 class DominanceEngine3:
     NAME = "DominanceEngine3"
     STATS = {"health": 5, "attack": 15, "critical": 0, "heal": 0}
